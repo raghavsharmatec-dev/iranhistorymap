@@ -1,0 +1,15 @@
+{
+  "secret_key": "iran_dar_gozar_tarikh_secret_key",
+  "mongo": {
+    "db": "iran_dar_gozar_tarikh"
+  },
+  "docs_path": "./docs",
+  "gmail": {
+    "email": "iranhistorymap@gmail.com",
+    "password": "Iran@2020"
+  },
+  "register_email": {
+		"subject": "خوش آمدید به ایران در گذر تاریخ",
+		"message": "ثبت شما با موفقیت انجام شد و به وبسایت ایران در گذر تاریخ خوش آمدید."
+	}
+}

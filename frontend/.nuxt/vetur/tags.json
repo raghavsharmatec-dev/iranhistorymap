@@ -1,0 +1,23 @@
+{
+  "CommentBox": {
+    "description": "Auto imported from components/commentBox.vue"
+  },
+  "FilterBox": {
+    "description": "Auto imported from components/filterBox.vue"
+  },
+  "IHMGrid": {
+    "description": "Auto imported from components/IHM-Grid.vue"
+  },
+  "Login": {
+    "description": "Auto imported from components/login.vue"
+  },
+  "Logo": {
+    "description": "Auto imported from components/Logo.vue"
+  },
+  "SearchBox": {
+    "description": "Auto imported from components/searchBox.vue"
+  },
+  "Signup": {
+    "description": "Auto imported from components/signup.vue"
+  }
+}

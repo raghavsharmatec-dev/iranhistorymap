@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="20" height="20" viewBox="0 0 20 20">
+    <defs>
+        <path id="prefix__a" d="M0 0H24V24H0z"/>
+    </defs>
+    <g fill="none" fill-rule="evenodd" transform="translate(-2 -2)">
+        <mask id="prefix__b" fill="#fff">
+            <use xlink:href="#prefix__a"/>
+        </mask>
+        <g stroke="#939393" stroke-linecap="round" stroke-linejoin="round" stroke-width="1" mask="url(#prefix__b)">
+            <g transform="translate(3.2 3.2)">
+                <circle cx="7.68" cy="7.68" r="7.68"/>
+                <path d="M17.28 17.28L13.104 13.104"/>
+            </g>
+        </g>
+    </g>
+</svg>

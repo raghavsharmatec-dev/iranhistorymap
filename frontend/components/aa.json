@@ -1,0 +1,444 @@
+{
+    "Arabs": {
+        "background_color": "#9dc091",
+        "background_color_dark": "",
+        "created": "2021-04-09T15:24:23.38Z",
+        "description": "",
+        "description_eng": "Arabs",
+        "icon": "assets/uploads/2021/july/2525188502281913532-large.png",
+        "icon_dark": "",
+        "id": "607071a7a98f433e3ecd9da7",
+        "name": "",
+        "name_eng": "Arabs",
+        "parent": {
+
+        },
+        "text_color": "",
+        "text_color_dark": ""
+    },
+    "Art": {
+        "background_color": "#3dc9bb",
+        "background_color_dark": "#2576bc",
+        "created": "2021-02-05T08:22:53.979Z",
+        "description": "",
+        "description_eng": "Works of art",
+        "icon": "assets/uploads/2021/july/7890081897960103881-large.png",
+        "icon_dark": "assets/uploads/2021/july/8090674188527156099-large.png",
+        "id": "601d005d66c431ff2e8a14fb",
+        "name": "هنر",
+        "name_eng": "Art",
+        "parent": {
+
+        },
+        "text_color": "#ffffff",
+        "text_color_dark": "#ffffff"
+    },
+    "Attack": {
+        "background_color": "#c17a87",
+        "background_color_dark": "#ce5832",
+        "created": "2021-02-05T08:22:53.163Z",
+        "description": "",
+        "description_eng": "Invasion, attack, plunder",
+        "icon": "assets/uploads/2021/july/3833346439496142161-large.png",
+        "icon_dark": "",
+        "id": "601d005d66c431ff2e8a14ef",
+        "name": "حمله",
+        "name_eng": "Attack",
+        "parent": {
+
+        },
+        "text_color": "#ffffff",
+        "text_color_dark": "#ffffff"
+    },
+    "Authorship": {
+        "background_color": "#6894b1",
+        "background_color_dark": "#7cb442",
+        "created": "2021-02-05T08:22:53.698Z",
+        "description": "",
+        "description_eng": "Authorship, essaying",
+        "icon": "assets/uploads/2021/july/2523574633058846950-large.png",
+        "icon_dark": "",
+        "id": "601d005d66c431ff2e8a14f8",
+        "name": "تالیف",
+        "name_eng": "Authorship",
+        "parent": {
+
+        },
+        "text_color": "#ffffff",
+        "text_color_dark": "#ffffff"
+    },
+    "Christianity": {
+        "background_color": "#7bc2b4",
+        "background_color_dark": "#66a043",
+        "created": "2021-02-05T08:22:53.689Z",
+        "description": "",
+        "description_eng": "Events related to Christianity",
+        "icon": "assets/uploads/2021/july/8030703671535557385-large.png",
+        "icon_dark": "",
+        "id": "601d005d66c431ff2e8a14f6",
+        "name": "مسیحیت",
+        "name_eng": "Christianity",
+        "parent": {
+
+        },
+        "text_color": "#ffffff",
+        "text_color_dark": "#ffffff"
+    },
+    "Clergy": {
+        "background_color": "#a28baf",
+        "background_color_dark": "#570000",
+        "created": "2021-03-13T11:31:15.65Z",
+        "description": "",
+        "description_eng": "Clergy",
+        "icon": "assets/uploads/2021/july/683473798595446495-large.png",
+        "icon_dark": "",
+        "id": "604ca283351cb89936d9dbcf",
+        "name": "",
+        "name_eng": "Clergy",
+        "parent": {
+
+        },
+        "text_color": "#ffffff",
+        "text_color_dark": "#ffffff"
+    },
+    "Council": {
+        "background_color": "#607e52",
+        "background_color_dark": "#2d2b82",
+        "created": "2021-03-15T05:33:39.371Z",
+        "description": "",
+        "description_eng": "Council",
+        "icon": "assets/uploads/2021/july/6775367577749710226-large.png",
+        "icon_dark": "",
+        "id": "604ef1b3351cb89936d9dbd0",
+        "name": "",
+        "name_eng": "Council",
+        "parent": {
+
+        },
+        "text_color": "#ffffff",
+        "text_color_dark": "#ffffff"
+    },
+    "Culture": {
+        "background_color": "#63bbbf",
+        "background_color_dark": "#5974b8",
+        "created": "2021-02-05T08:22:53.685Z",
+        "description": "",
+        "description_eng": "Scholarship, learning, schooling",
+        "icon": "assets/uploads/2021/july/5585337421043632380-large.png",
+        "icon_dark": "",
+        "id": "601d005d66c431ff2e8a14f5",
+        "name": "فرهنگ",
+        "name_eng": "Culture",
+        "parent": {
+
+        },
+        "text_color": "#ffffff",
+        "text_color_dark": "#ffffff"
+    },
+    "Death": {
+        "background_color": "#a88d75",
+        "background_color_dark": "#616261",
+        "created": "2021-02-05T08:22:53.146Z",
+        "description": "",
+        "description_eng": "Death of notable people",
+        "icon": "assets/uploads/2021/july/1535894989523031359-large.png",
+        "icon_dark": "",
+        "id": "601d005d66c431ff2e8a14eb",
+        "name": "مرگ",
+        "name_eng": "Death",
+        "parent": {
+
+        },
+        "text_color": "#ffffff",
+        "text_color_dark": "#ffffff"
+    },
+    "East": {
+        "background_color": "#4d5980",
+        "background_color_dark": "#1141d0",
+        "created": "2021-03-26T05:15:14.603Z",
+        "description": "",
+        "description_eng": "East",
+        "icon": "assets/uploads/2021/july/1439736928851041018-large.png",
+        "icon_dark": "",
+        "id": "605d6de2a98f433e3ecd9d6c",
+        "name": "",
+        "name_eng": "East",
+        "parent": {
+
+        },
+        "text_color": "#ffffff",
+        "text_color_dark": "#ffffff"
+    },
+    "Economy": {
+        "background_color": "#a69454",
+        "background_color_dark": "#455b63",
+        "created": "2021-02-05T08:22:53.709Z",
+        "description": "",
+        "description_eng": "Events related to economy, trade, business",
+        "icon": "assets/uploads/2021/july/4987961943459319285-large.png",
+        "icon_dark": "",
+        "id": "601d005d66c431ff2e8a14f9",
+        "name": "اقتصاد",
+        "name_eng": "Economy",
+        "parent": {
+
+        },
+        "text_color": "#ffffff",
+        "text_color_dark": "#ffffff"
+    },
+    "Infrastructure": {
+        "background_color": "#c18163",
+        "background_color_dark": "#243138",
+        "created": "2021-02-05T08:22:53.691Z",
+        "description": "",
+        "description_eng": "Infrastructures, facilities, developing initiatives",
+        "icon": "assets/uploads/2021/july/6899205064170075422-large.png",
+        "icon_dark": "",
+        "id": "601d005d66c431ff2e8a14f7",
+        "name": "زیرساخت",
+        "name_eng": "Infrastructure",
+        "parent": {
+
+        },
+        "text_color": "#ffffff",
+        "text_color_dark": "#ffffff"
+    },
+    "Initiation": {
+        "background_color": "#c489bc",
+        "background_color_dark": "#7f2a8e",
+        "created": "2021-02-05T08:22:53.149Z",
+        "description": "",
+        "description_eng": "Initiation of major issues",
+        "icon": "assets/uploads/2021/march/413964904744364159-large.png",
+        "icon_dark": "assets/uploads/2021/march/2509386757483122837-large.png",
+        "id": "601d005d66c431ff2e8a14ee",
+        "name": "تاسیس",
+        "name_eng": "Initiation",
+        "parent": {
+
+        },
+        "text_color": "#ffffff",
+        "text_color_dark": "#ffffff"
+    },
+    "Islam": {
+        "background_color": "#53aa87",
+        "background_color_dark": "#297f3e",
+        "created": "2021-02-05T08:22:53.147Z",
+        "description": "",
+        "description_eng": "Events specifically related to Islam",
+        "icon": "assets/uploads/2021/july/3769177839411688204-large.png",
+        "icon_dark": "",
+        "id": "601d005d66c431ff2e8a14ec",
+        "name": "اسلام",
+        "name_eng": "Islam",
+        "parent": {
+
+        },
+        "text_color": "#ffffff",
+        "text_color_dark": "#ffffff"
+    },
+    "Kill": {
+        "background_color": "#a88d75",
+        "background_color_dark": "#455b63",
+        "created": "2021-02-05T08:22:53.148Z",
+        "description": "",
+        "description_eng": "Deliberate killings, massacres",
+        "icon": "assets/uploads/2021/july/1535894989523031359-large.png",
+        "icon_dark": "",
+        "id": "601d005d66c431ff2e8a14ed",
+        "name": "کشته شده",
+        "name_eng": "Kill",
+        "parent": {
+
+        },
+        "text_color": "#ffffff",
+        "text_color_dark": "#ffffff"
+    },
+    "Media": {
+        "background_color": "#a28bcc",
+        "background_color_dark": "#654d1e",
+        "created": "2021-02-05T08:22:53.994Z",
+        "description": "",
+        "description_eng": "Media",
+        "icon": "assets/uploads/2021/july/6895974452421463464-large.png",
+        "icon_dark": "",
+        "id": "601d005d66c431ff2e8a14fc",
+        "name": "رسانه",
+        "name_eng": "Media",
+        "parent": {
+
+        },
+        "text_color": "#ffffff",
+        "text_color_dark": "#ffffff"
+    },
+    "Mishap": {
+        "background_color": "#bd79a7",
+        "background_color_dark": "#8f2448",
+        "created": "2021-02-05T08:22:53.684Z",
+        "description": "",
+        "description_eng": "Mishaps, calamities, chaos, anarchy",
+        "icon": "assets/uploads/2021/july/8243614316944643771-large.png",
+        "icon_dark": "",
+        "id": "601d005d66c431ff2e8a14f4",
+        "name": "فجایع طبیعی",
+        "name_eng": "Mishap",
+        "parent": {
+
+        },
+        "text_color": "#ffffff",
+        "text_color_dark": "#ffffff"
+    },
+    "News": {
+        "background_color": "#faa823",
+        "background_color_dark": "#d3a04b",
+        "created": "2021-02-05T08:22:53.842Z",
+        "description": "",
+        "description_eng": "News and media ",
+        "icon": "assets/uploads/2021/july/5680359778708641997-large.png",
+        "icon_dark": "",
+        "id": "601d005d66c431ff2e8a14fa",
+        "name": "اخبار",
+        "name_eng": "News",
+        "parent": {
+
+        },
+        "text_color": "#ffffff",
+        "text_color_dark": "#ffffff"
+    },
+    "Overview": {
+        "background_color": "#ffff00",
+        "background_color_dark": "#ffff00",
+        "created": "2021-02-05T08:22:52.623Z",
+        "description": "",
+        "description_eng": "Overview",
+        "icon": "",
+        "icon_dark": "",
+        "id": "601d005c66c431ff2e8a14e9",
+        "name": "نگاه کلان",
+        "name_eng": "Overview",
+        "parent": {
+
+        },
+        "text_color": "#000000",
+        "text_color_dark": "#000000"
+    },
+    "Politics": {
+        "background_color": "#aca872",
+        "background_color_dark": "#994a9d",
+        "created": "2021-02-05T08:22:53.184Z",
+        "description": "",
+        "description_eng": "Politics, foreign affairs, governance",
+        "icon": "assets/uploads/2021/july/3497477148974452398-large.png",
+        "icon_dark": "",
+        "id": "601d005d66c431ff2e8a14f0",
+        "name": "سیاست",
+        "name_eng": "Politics",
+        "parent": {
+
+        },
+        "text_color": "#ffffff",
+        "text_color_dark": "#ffffff"
+    },
+    "Reign": {
+        "background_color": "#4a2d7e",
+        "background_color_dark": "#4a2d7e",
+        "created": "2021-02-05T08:22:53.139Z",
+        "description": "",
+        "description_eng": "Reign",
+        "icon": "assets/uploads/2021/july/7962629636335451320-large.png",
+        "icon_dark": "",
+        "id": "601d005d66c431ff2e8a14ea",
+        "name": "حکومت",
+        "name_eng": "Reign",
+        "parent": {
+
+        },
+        "text_color": "#ffffff",
+        "text_color_dark": "#ffffff"
+    },
+    "Revolt": {
+        "background_color": "#be3926",
+        "background_color_dark": "#a34529",
+        "created": "2021-02-05T08:22:53.243Z",
+        "description": "",
+        "description_eng": "Revolt, rebellion",
+        "icon": "assets/uploads/2021/july/6710491148955377573-large.png",
+        "icon_dark": "",
+        "id": "601d005d66c431ff2e8a14f2",
+        "name": "شورش",
+        "name_eng": "Revolt",
+        "parent": {
+
+        },
+        "text_color": "#ffffff",
+        "text_color_dark": "#ffffff"
+    },
+    "Science": {
+        "background_color": "#0e8490",
+        "background_color_dark": "#186c73",
+        "created": "2021-02-05T08:22:53.682Z",
+        "description": "",
+        "description_eng": "Science, invention, technology",
+        "icon": "assets/uploads/2021/july/3110999815162851565-large.png",
+        "icon_dark": "",
+        "id": "601d005d66c431ff2e8a14f3",
+        "name": "دانش",
+        "name_eng": "Science",
+        "parent": {
+
+        },
+        "text_color": "#ffffff",
+        "text_color_dark": "#ffffff"
+    },
+    "Viziership": {
+        "background_color": "#12ca1e",
+        "background_color_dark": "#864c9e",
+        "created": "2021-02-19T06:33:35.931Z",
+        "description": "",
+        "description_eng": "Viziership",
+        "icon": "assets/uploads/2021/july/144479175884250069-large.png",
+        "icon_dark": "",
+        "id": "602f5bbfa7b0642a13f96c88",
+        "name": "وزارت",
+        "name_eng": "Viziership",
+        "parent": {
+
+        },
+        "text_color": "#ffffff",
+        "text_color_dark": "#ffffff"
+    },
+    "War": {
+        "background_color": "#d62027",
+        "background_color_dark": "#ab282a",
+        "created": "2021-02-05T08:22:53.224Z",
+        "description": "",
+        "description_eng": "Warfare",
+        "icon": "assets/uploads/2021/july/4855417544701746079-large.png",
+        "icon_dark": "",
+        "id": "601d005d66c431ff2e8a14f1",
+        "name": "جنگ",
+        "name_eng": "War",
+        "parent": {
+
+        },
+        "text_color": "#ffffff",
+        "text_color_dark": "#ffffff"
+    },
+    "West": {
+        "background_color": "#598a93",
+        "background_color_dark": "#20c10b",
+        "created": "2021-03-28T11:58:10.693Z",
+        "description": "",
+        "description_eng": "West",
+        "icon": "assets/uploads/2021/july/7743389098674118693-large.png",
+        "icon_dark": "",
+        "id": "60606f52a98f433e3ecd9d79",
+        "name": "",
+        "name_eng": "West",
+        "parent": {
+
+        },
+        "text_color": "",
+        "text_color_dark": ""
+    }
+}

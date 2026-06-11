@@ -1,0 +1,1 @@
+(window.webpackJsonp=window.webpackJsonp||[]).push([[22],{658:function(t,e,n){"use strict";n.r(e);var r={mounted:function(){this.$router.push("/events")}},o=n(82),component=Object(o.a)(r,(function(){var t=this.$createElement;return(this._self._c||t)("div",{attrs:{id:"page"}})}),[],!1,null,null,null);e.default=component.exports}}]);

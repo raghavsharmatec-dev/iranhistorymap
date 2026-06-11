@@ -1,0 +1,43 @@
+
+.light {
+
+	--color-primary: #27AE60;
+  --color-success: #27AE60;
+  --color-accent: #0084F4;
+	--color-error: #EB5757;
+
+	/* background colors */
+	--color-main-bg: #F9F9F9;
+	--color-card-bg: #FFFFFF;
+	--color-input-bg: #FFFFFF;
+
+	/* text colors*/
+	--color-text-primary: #333333;
+	--color-text-secondary: #A4A4A4;
+	--color-text-accent: #D3D3D3;
+	--color-text-table: #1B1B1B;
+
+    /* header color */
+    --color-header-bg: #FFFFFF;
+
+	/* svg color */
+	--color-svg-primary: #000000;
+
+	/* hover color*/
+	--color-hover: #f2f5f8;
+
+	/* border color */
+	--color-table-border: #E7E7ED;
+
+
+	/* active color*/
+	--color-active: #c1c1c1;
+
+	/* box shadow */
+	--box-shadow: 0px 0px 9px rgba(0, 0, 0, 0.08);
+	--box-shadow-input: 0px 4px 8px rgba(44, 39, 56, 0.04);
+}
+
+body{
+	color: #000;
+}

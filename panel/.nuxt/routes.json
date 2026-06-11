@@ -1,0 +1,212 @@
+[
+  {
+    "name": "backup",
+    "path": "/backup",
+    "component": "D:\\\\app\\\\My Project\\\\LocationAllProjects\\\\freeLanser\\\\zolfaghary(vision)\\\\irangozar\\\\panel\\\\pages\\\\backup\\\\index.vue",
+    "chunkName": "pages/backup/index",
+    "_name": "_2305df88"
+  },
+  {
+    "name": "comments",
+    "path": "/comments",
+    "component": "D:\\\\app\\\\My Project\\\\LocationAllProjects\\\\freeLanser\\\\zolfaghary(vision)\\\\irangozar\\\\panel\\\\pages\\\\comments\\\\index.vue",
+    "chunkName": "pages/comments/index",
+    "_name": "_b0d147d4"
+  },
+  {
+    "name": "donate",
+    "path": "/donate",
+    "component": "D:\\\\app\\\\My Project\\\\LocationAllProjects\\\\freeLanser\\\\zolfaghary(vision)\\\\irangozar\\\\panel\\\\pages\\\\donate\\\\index.vue",
+    "chunkName": "pages/donate/index",
+    "_name": "_3e1b668a"
+  },
+  {
+    "name": "events",
+    "path": "/events",
+    "component": "D:\\\\app\\\\My Project\\\\LocationAllProjects\\\\freeLanser\\\\zolfaghary(vision)\\\\irangozar\\\\panel\\\\pages\\\\events\\\\index.vue",
+    "chunkName": "pages/events/index",
+    "_name": "_17dcc7d1"
+  },
+  {
+    "name": "gallery",
+    "path": "/gallery",
+    "component": "D:\\\\app\\\\My Project\\\\LocationAllProjects\\\\freeLanser\\\\zolfaghary(vision)\\\\irangozar\\\\panel\\\\pages\\\\gallery\\\\index.vue",
+    "chunkName": "pages/gallery/index",
+    "_name": "_6b2f80b8"
+  },
+  {
+    "name": "roles",
+    "path": "/roles",
+    "component": "D:\\\\app\\\\My Project\\\\LocationAllProjects\\\\freeLanser\\\\zolfaghary(vision)\\\\irangozar\\\\panel\\\\pages\\\\roles\\\\index.vue",
+    "chunkName": "pages/roles/index",
+    "_name": "_add07f26"
+  },
+  {
+    "name": "settings",
+    "path": "/settings",
+    "component": "D:\\\\app\\\\My Project\\\\LocationAllProjects\\\\freeLanser\\\\zolfaghary(vision)\\\\irangozar\\\\panel\\\\pages\\\\settings.vue",
+    "chunkName": "pages/settings",
+    "_name": "_d4c474ca"
+  },
+  {
+    "name": "story",
+    "path": "/story",
+    "component": "D:\\\\app\\\\My Project\\\\LocationAllProjects\\\\freeLanser\\\\zolfaghary(vision)\\\\irangozar\\\\panel\\\\pages\\\\story\\\\index.vue",
+    "chunkName": "pages/story/index",
+    "_name": "_3c5d4335"
+  },
+  {
+    "name": "tags",
+    "path": "/tags",
+    "component": "D:\\\\app\\\\My Project\\\\LocationAllProjects\\\\freeLanser\\\\zolfaghary(vision)\\\\irangozar\\\\panel\\\\pages\\\\tags\\\\index.vue",
+    "chunkName": "pages/tags/index",
+    "_name": "_211efcd1"
+  },
+  {
+    "name": "tickets",
+    "path": "/tickets",
+    "component": "D:\\\\app\\\\My Project\\\\LocationAllProjects\\\\freeLanser\\\\zolfaghary(vision)\\\\irangozar\\\\panel\\\\pages\\\\tickets\\\\index.vue",
+    "chunkName": "pages/tickets/index",
+    "_name": "_52c6e203"
+  },
+  {
+    "name": "types",
+    "path": "/types",
+    "component": "D:\\\\app\\\\My Project\\\\LocationAllProjects\\\\freeLanser\\\\zolfaghary(vision)\\\\irangozar\\\\panel\\\\pages\\\\types\\\\index.vue",
+    "chunkName": "pages/types/index",
+    "_name": "_7644c931"
+  },
+  {
+    "name": "user",
+    "path": "/user",
+    "component": "D:\\\\app\\\\My Project\\\\LocationAllProjects\\\\freeLanser\\\\zolfaghary(vision)\\\\irangozar\\\\panel\\\\pages\\\\user.vue",
+    "chunkName": "pages/user",
+    "_name": "_997ddd7a"
+  },
+  {
+    "name": "users",
+    "path": "/users",
+    "component": "D:\\\\app\\\\My Project\\\\LocationAllProjects\\\\freeLanser\\\\zolfaghary(vision)\\\\irangozar\\\\panel\\\\pages\\\\users\\\\index.vue",
+    "chunkName": "pages/users/index",
+    "_name": "_b65c577c"
+  },
+  {
+    "name": "auth-forget-password",
+    "path": "/auth/forget-password",
+    "component": "D:\\\\app\\\\My Project\\\\LocationAllProjects\\\\freeLanser\\\\zolfaghary(vision)\\\\irangozar\\\\panel\\\\pages\\\\auth\\\\forget-password.vue",
+    "chunkName": "pages/auth/forget-password",
+    "_name": "_4a2ca1ea"
+  },
+  {
+    "name": "auth-login",
+    "path": "/auth/login",
+    "component": "D:\\\\app\\\\My Project\\\\LocationAllProjects\\\\freeLanser\\\\zolfaghary(vision)\\\\irangozar\\\\panel\\\\pages\\\\auth\\\\login.vue",
+    "chunkName": "pages/auth/login",
+    "_name": "_a652920e"
+  },
+  {
+    "name": "auth-reset-password",
+    "path": "/auth/reset-password",
+    "component": "D:\\\\app\\\\My Project\\\\LocationAllProjects\\\\freeLanser\\\\zolfaghary(vision)\\\\irangozar\\\\panel\\\\pages\\\\auth\\\\reset-password.vue",
+    "chunkName": "pages/auth/reset-password",
+    "_name": "_5b003cf9"
+  },
+  {
+    "name": "auth-signup",
+    "path": "/auth/signup",
+    "component": "D:\\\\app\\\\My Project\\\\LocationAllProjects\\\\freeLanser\\\\zolfaghary(vision)\\\\irangozar\\\\panel\\\\pages\\\\auth\\\\signup.vue",
+    "chunkName": "pages/auth/signup",
+    "_name": "_3a5a1538"
+  },
+  {
+    "name": "comments-add",
+    "path": "/comments/add",
+    "component": "D:\\\\app\\\\My Project\\\\LocationAllProjects\\\\freeLanser\\\\zolfaghary(vision)\\\\irangozar\\\\panel\\\\pages\\\\comments\\\\add.vue",
+    "chunkName": "pages/comments/add",
+    "_name": "_ecc4b136"
+  },
+  {
+    "name": "events-add",
+    "path": "/events/add",
+    "component": "D:\\\\app\\\\My Project\\\\LocationAllProjects\\\\freeLanser\\\\zolfaghary(vision)\\\\irangozar\\\\panel\\\\pages\\\\events\\\\add.vue",
+    "chunkName": "pages/events/add",
+    "_name": "_5b9e7440"
+  },
+  {
+    "name": "roles-add",
+    "path": "/roles/add",
+    "component": "D:\\\\app\\\\My Project\\\\LocationAllProjects\\\\freeLanser\\\\zolfaghary(vision)\\\\irangozar\\\\panel\\\\pages\\\\roles\\\\add.vue",
+    "chunkName": "pages/roles/add",
+    "_name": "_67c9357c"
+  },
+  {
+    "name": "story-add",
+    "path": "/story/add",
+    "component": "D:\\\\app\\\\My Project\\\\LocationAllProjects\\\\freeLanser\\\\zolfaghary(vision)\\\\irangozar\\\\panel\\\\pages\\\\story\\\\add.vue",
+    "chunkName": "pages/story/add",
+    "_name": "_52a0ca44"
+  },
+  {
+    "name": "tags-add",
+    "path": "/tags/add",
+    "component": "D:\\\\app\\\\My Project\\\\LocationAllProjects\\\\freeLanser\\\\zolfaghary(vision)\\\\irangozar\\\\panel\\\\pages\\\\tags\\\\add.vue",
+    "chunkName": "pages/tags/add",
+    "_name": "_407c3ae0"
+  },
+  {
+    "name": "types-add",
+    "path": "/types/add",
+    "component": "D:\\\\app\\\\My Project\\\\LocationAllProjects\\\\freeLanser\\\\zolfaghary(vision)\\\\irangozar\\\\panel\\\\pages\\\\types\\\\add.vue",
+    "chunkName": "pages/types/add",
+    "_name": "_c92cc180"
+  },
+  {
+    "name": "events-id",
+    "path": "/events/:id",
+    "component": "D:\\\\app\\\\My Project\\\\LocationAllProjects\\\\freeLanser\\\\zolfaghary(vision)\\\\irangozar\\\\panel\\\\pages\\\\events\\\\_id.vue",
+    "chunkName": "pages/events/_id",
+    "_name": "_70ec8a79"
+  },
+  {
+    "name": "roles-id",
+    "path": "/roles/:id",
+    "component": "D:\\\\app\\\\My Project\\\\LocationAllProjects\\\\freeLanser\\\\zolfaghary(vision)\\\\irangozar\\\\panel\\\\pages\\\\roles\\\\_id.vue",
+    "chunkName": "pages/roles/_id",
+    "_name": "_0684fa15"
+  },
+  {
+    "name": "story-id",
+    "path": "/story/:id",
+    "component": "D:\\\\app\\\\My Project\\\\LocationAllProjects\\\\freeLanser\\\\zolfaghary(vision)\\\\irangozar\\\\panel\\\\pages\\\\story\\\\_id.vue",
+    "chunkName": "pages/story/_id",
+    "_name": "_1d46e246"
+  },
+  {
+    "name": "tags-id",
+    "path": "/tags/:id",
+    "component": "D:\\\\app\\\\My Project\\\\LocationAllProjects\\\\freeLanser\\\\zolfaghary(vision)\\\\irangozar\\\\panel\\\\pages\\\\tags\\\\_id.vue",
+    "chunkName": "pages/tags/_id",
+    "_name": "_4190010e"
+  },
+  {
+    "name": "types-id",
+    "path": "/types/:id",
+    "component": "D:\\\\app\\\\My Project\\\\LocationAllProjects\\\\freeLanser\\\\zolfaghary(vision)\\\\irangozar\\\\panel\\\\pages\\\\types\\\\_id.vue",
+    "chunkName": "pages/types/_id",
+    "_name": "_3a2563d9"
+  },
+  {
+    "name": "users-id",
+    "path": "/users/:id",
+    "component": "D:\\\\app\\\\My Project\\\\LocationAllProjects\\\\freeLanser\\\\zolfaghary(vision)\\\\irangozar\\\\panel\\\\pages\\\\users\\\\_id.vue",
+    "chunkName": "pages/users/_id",
+    "_name": "_802801ac"
+  },
+  {
+    "name": "index",
+    "path": "/",
+    "component": "D:\\\\app\\\\My Project\\\\LocationAllProjects\\\\freeLanser\\\\zolfaghary(vision)\\\\irangozar\\\\panel\\\\pages\\\\index.vue",
+    "chunkName": "pages/index",
+    "_name": "_7322de0a"
+  }
+]
